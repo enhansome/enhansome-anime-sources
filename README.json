@@ -23,7 +23,7 @@
                     "open_issues": 298,
                     "owner": "manga-download",
                     "repo": "hakuneko",
-                    "stars": 6427,
+                    "stars": 6430,
                     "topics": [
                       "anime",
                       "anime-downloader",
@@ -79,7 +79,7 @@
                     "open_issues": 61,
                     "owner": "anime-dl",
                     "repo": "anime-downloader",
-                    "stars": 2000,
+                    "stars": 1999,
                     "topics": [
                       "9anime",
                       "anime",
@@ -208,7 +208,7 @@
                     "open_issues": 3,
                     "owner": "insomniachi",
                     "repo": "Totoro",
-                    "stars": 285,
+                    "stars": 284,
                     "topics": [
                       "anilist",
                       "anime",
@@ -267,11 +267,11 @@
                     "id": 521189491,
                     "language": "Kotlin",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-27T18:46:15Z",
-                    "open_issues": 590,
+                    "last_commit": "2026-11-28T21:15:43Z",
+                    "open_issues": 595,
                     "owner": "recloudstream",
                     "repo": "cloudstream",
-                    "stars": 11438,
+                    "stars": 11453,
                     "topics": [
                       "android",
                       "good-first-issue",
@@ -299,7 +299,7 @@
                     "open_issues": 385,
                     "owner": "aniyomiorg",
                     "repo": "aniyomi",
-                    "stars": 7917,
+                    "stars": 7915,
                     "topics": [
                       "android",
                       "anime",
@@ -324,7 +324,7 @@
                     "open_issues": 13,
                     "owner": "kl3jvi",
                     "repo": "animity",
-                    "stars": 1134,
+                    "stars": 1133,
                     "topics": [
                       "android",
                       "android-app",
@@ -352,7 +352,7 @@
                     "open_issues": 47,
                     "owner": "animiruorg",
                     "repo": "Animiru",
-                    "stars": 935,
+                    "stars": 936,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:07:48.598Z"
@@ -394,7 +394,7 @@
                     "open_issues": 25,
                     "owner": "XenTeckzX",
                     "repo": "FireAnime",
-                    "stars": 222,
+                    "stars": 221,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:07:48.598Z"
@@ -463,11 +463,11 @@
                     "id": 320936145,
                     "language": "C#",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-25T17:54:03Z",
+                    "last_commit": "2026-11-28T17:27:53Z",
                     "open_issues": 168,
                     "owner": "Kareadita",
                     "repo": "Kavita",
-                    "stars": 12193,
+                    "stars": 12198,
                     "topics": [
                       "annotations",
                       "cbz",
@@ -509,7 +509,7 @@
                     "open_issues": 298,
                     "owner": "manga-download",
                     "repo": "hakuneko",
-                    "stars": 6427,
+                    "stars": 6430,
                     "topics": [
                       "anime",
                       "anime-downloader",
@@ -534,11 +534,11 @@
                     "id": 78461332,
                     "language": "JavaScript",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-27T19:45:58Z",
-                    "open_issues": 77,
+                    "last_commit": "2026-11-28T17:12:27Z",
+                    "open_issues": 79,
                     "owner": "ollm",
                     "repo": "OpenComic",
-                    "stars": 2055,
+                    "stars": 2057,
                     "topics": [
                       "comic",
                       "comic-viewer",
@@ -657,11 +657,11 @@
                     "id": 302512523,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T08:17:33Z",
-                    "open_issues": 352,
+                    "last_commit": "2026-11-28T07:45:11Z",
+                    "open_issues": 336,
                     "owner": "lnreader",
                     "repo": "lnreader",
-                    "stars": 3016,
+                    "stars": 3017,
                     "topics": [
                       "android",
                       "light-novels",
@@ -684,11 +684,11 @@
                     "id": 351162779,
                     "language": "Kotlin",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-21T15:15:46Z",
-                    "open_issues": 299,
+                    "last_commit": "2026-11-28T15:23:52Z",
+                    "open_issues": 297,
                     "owner": "LagradOst",
                     "repo": "QuickNovel",
-                    "stars": 1907,
+                    "stars": 1908,
                     "topics": [
                       "android",
                       "lightnovel"
@@ -711,7 +711,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:39:49.563Z",
+    "last_updated": "2026-11-28T22:55:17.909Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of everything related to anime.",
