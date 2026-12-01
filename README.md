@@ -164,9 +164,9 @@ A curated list of all things anime - streaming/downloading/reading/tracking/foru
 
 #### PC
 
-* [hakuneko](https://github.com/manga-download/hakuneko) ⭐ 6,434 | 🐛 297 | 🌐 JavaScript | 📅 2026-03-29
+* [hakuneko](https://github.com/manga-download/hakuneko) ⭐ 6,435 | 🐛 297 | 🌐 JavaScript | 📅 2026-03-29
 * [taiga](https://github.com/erengy/taiga) ⭐ 2,343 | 🐛 202 | 🌐 C++ | 📅 2026-11-15
-* [anime-downloader](https://github.com/vn-ki/anime-downloader) ⭐ 2,000 | 🐛 61 | 🌐 Python | 📅 2022-12-08
+* [anime-downloader](https://github.com/vn-ki/anime-downloader) ⭐ 1,999 | 🐛 61 | 🌐 Python | 📅 2022-12-08
 * [monkey-dl](https://github.com/Oshan96/monkey-dl) ⭐ 915 | 🐛 43 | 🌐 Python | 📅 2023-05-22
 * [trackma](https://github.com/z411/trackma) ⭐ 890 | 🐛 127 | 🌐 Python | 📅 2026-11-29
 * [yuna](https://github.com/BeeeQueue/yuna) ⚠️ Archived
@@ -177,9 +177,9 @@ A curated list of all things anime - streaming/downloading/reading/tracking/foru
 
 #### Mobile
 
-* [Cloudstream](https://github.com/recloudstream/cloudstream) ⭐ 11,465 | 🐛 594 | 🌐 Kotlin | 📅 2026-11-29
+* [Cloudstream](https://github.com/recloudstream/cloudstream) ⭐ 11,476 | 🐛 598 | 🌐 Kotlin | 📅 2026-11-30
 * [Aniyomi](https://github.com/jmir1/aniyomi) ⚠️ Archived
-* [Animity](https://github.com/kl3jvi/animity) ⭐ 1,134 | 🐛 13 | 📅 2025-09-29
+* [Animity](https://github.com/kl3jvi/animity) ⭐ 1,135 | 🐛 13 | 📅 2025-09-29
 * [Animiru](https://github.com/Quickdesh/Animiru) ⭐ 939 | 🐛 47 | 🌐 Kotlin | 📅 2026-11-18
 * [Kuro](https://github.com/deceptions/no) ⭐ 297 | 🐛 84 | 🌐 Kotlin | 📅 2023-05-19
 * [FireAnime](https://github.com/XenTeckzX/FireAnime) ⭐ 222 | 🐛 25 | 📅 2022-12-22
@@ -241,15 +241,15 @@ A curated list of all things anime - streaming/downloading/reading/tracking/foru
 
 #### PC
 
-* [kavita](https://github.com/Kareadita/Kavita) ⭐ 12,209 | 🐛 169 | 🌐 C# | 📅 2026-11-28
-* [hakuneko](https://github.com/manga-download/hakuneko) ⭐ 6,434 | 🐛 297 | 🌐 JavaScript | 📅 2026-03-29
-* [OpenComic](https://github.com/ollm/OpenComic) ⭐ 2,059 | 🐛 83 | 🌐 JavaScript | 📅 2026-11-28
+* [kavita](https://github.com/Kareadita/Kavita) ⭐ 12,217 | 🐛 170 | 🌐 C# | 📅 2026-11-30
+* [hakuneko](https://github.com/manga-download/hakuneko) ⭐ 6,435 | 🐛 297 | 🌐 JavaScript | 📅 2026-03-29
+* [OpenComic](https://github.com/ollm/OpenComic) ⭐ 2,060 | 🐛 83 | 🌐 JavaScript | 📅 2026-11-30
 * [FMD](https://github.com/riderkick/FMD) ⭐ 740 | 🐛 523 | 🌐 Pascal | 📅 2020-10-31
 * [doujindownloader](https://doujindownloader.com/)
 
 #### Mobile
 
-* [tachiyomij2k](https://github.com/Jays2Kings/tachiyomiJ2K) ⭐ 5,420 | 🐛 511 | 🌐 Kotlin | 📅 2026-11-29 Fork of Tachiyomi but it has way better ui than tachiyomi
+* [tachiyomij2k](https://github.com/Jays2Kings/tachiyomiJ2K) ⭐ 5,422 | 🐛 511 | 🌐 Kotlin | 📅 2026-12-01 Fork of Tachiyomi but it has way better ui than tachiyomi
 * [Tachiyomi](https://github.com/inorichi/tachiyomi)
 * [MangaReader](https://apps.apple.com/us/app/manga-reader-manga-viewer/id647701066)
 * [Paperback](https://apps.apple.com/app/paperback-manga-reader/id1519509781)
@@ -296,10 +296,10 @@ A curated list of all things anime - streaming/downloading/reading/tracking/foru
 
 #### Mobile
 
-* [LNReader](https://github.com/LNReader/lnreader) ⭐ 3,022 | 🐛 336 | 🌐 TypeScript | 📅 2026-11-28
-* [QuickNovel](https://github.com/LagradOst/QuickNovel) ⭐ 1,909 | 🐛 297 | 🌐 Kotlin | 📅 2026-11-29
+* [LNReader](https://github.com/LNReader/lnreader) ⭐ 3,025 | 🐛 337 | 🌐 TypeScript | 📅 2026-11-28
+* [QuickNovel](https://github.com/LagradOst/QuickNovel) ⭐ 1,909 | 🐛 298 | 🌐 Kotlin | 📅 2026-11-29
 * [Shosetsu](https://shosetsu.app/)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
